@@ -1,0 +1,12 @@
+<DIALTEMPLATE>
+  <TEMPLATE MATCH="911" TIMEOUT="0" User="Phone" />
+  <TEMPLATE MATCH="9911" TIMEOUT="0" User="Phone" />
+  <TEMPLATE MATCH="1.." TIMEOUT="0" User="Phone" />
+  <TEMPLATE MATCH="2.." TIMEOUT="0" User="Phone" />
+  <TEMPLATE MATCH="3.." TIMEOUT="0" User="Phone" />
+  <TEMPLATE MATCH="6.." TIMEOUT="0" User="Phone" />
+  <TEMPLATE MATCH="8.." TIMEOUT="0" User="Phone" />
+  <TEMPLATE MATCH="5.." TIMEOUT="0" User="Phone" />
+  <TEMPLATE MATCH="*.." TIMEOUT="3" User="Phone" />
+  <TEMPLATE MATCH="*" TIMEOUT="5" User="Phone" />
+</DIALTEMPLATE>

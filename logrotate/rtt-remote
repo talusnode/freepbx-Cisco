@@ -1,0 +1,8 @@
+/var/log/asterisk/rtt-remote.log {
+    su root asterisk
+    weekly
+    rotate 8
+    compress
+    missingok
+    notifempty
+}

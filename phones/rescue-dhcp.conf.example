@@ -1,0 +1,19 @@
+# For a phone stuck on "Upgrading" after a factory reset. TEMPORARY.
+# dnsmasq on the PBX answers this ONE phone and tells it where the firmware is.
+#   1. apt install dnsmasq; save this as /etc/dnsmasq.d/cisco-rescue.conf; edit it; restart dnsmasq
+#   2. Turn off DHCP on your router for about 15 minutes, so it doesn't answer the phone first
+#   3. When the phone is back, turn router DHCP on again and run: systemctl disable --now dnsmasq
+#   4. Set Alternate TFTP on the phone
+port=0
+interface=eth0
+bind-interfaces
+dhcp-range=192.168.1.0,static,255.255.255.0
+# phone MAC, an unused IP
+dhcp-host=00:11:22:33:44:55,192.168.1.50
+dhcp-ignore=tag:!known
+# gateway, DNS, then the PBX as TFTP server (options 150 and 66)
+dhcp-option=3,192.168.1.1
+dhcp-option=6,192.168.1.1
+dhcp-option=150,192.168.1.10
+dhcp-option=66,"192.168.1.10"
+log-dhcp

@@ -1,0 +1,23 @@
+# Real phone configs hold SIP passwords
+SEP*.cnf.xml
+# Cisco firmware: download it yourself, don't redistribute it
+*.loads
+*.sbn
+*.cop.sgn
+*.zip
+*.tar
+# Recordings and photos
+*.wav
+*.sln16
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.heic
+phones/converted/
+# Backups, keys, Python
+*.bak*
+*.sql
+*.env
+*secret*
+__pycache__/

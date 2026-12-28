@@ -1,0 +1,5 @@
+# Copy to /etc/cron.d/kids-lines on the PBX
+*/15 * * * * root /usr/local/bin/kids-weather.py >/dev/null 2>>/var/log/kids-weather.log
+5 0 * * * root /usr/local/bin/kids-funlines.py joke >/dev/null 2>>/var/log/kids-funlines.log
+15 0,6 * * * root /usr/local/bin/kids-funlines.py history >/dev/null 2>>/var/log/kids-funlines.log
+10 0,12 * * * root /usr/local/bin/kids-funlines.py moon >/dev/null 2>>/var/log/kids-funlines.log
