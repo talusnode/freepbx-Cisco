@@ -91,4 +91,8 @@ This stands on other people's work. Thank you to:
 - Free data from the [National Weather Service](https://www.weather.gov/documentation/services-web-api), [Wikimedia's On This Day feed](https://api.wikimedia.org/wiki/Feed_API) and the [US Naval Observatory](https://aa.usno.navy.mil/data/api)
 - [Tailscale](https://tailscale.com), for linking the houses
 
+## License
+
+[MIT](LICENSE). Use it, change it and share it. The license covers what's in this repo, not the firmware, voices, sounds and other projects it links to.
+
 Not affiliated with Cisco, Sangoma, Tin Can or anyone else named here. Trademarks belong to their owners.
