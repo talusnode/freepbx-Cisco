@@ -20,7 +20,8 @@ phone (static IP) → Raspberry Pi → Tailscale → PBX
 
    ```bash
    ./make_phone_config.py --model 7965 --mac 00:11:22:33:44:66 --ext 201 --name House2 \
-     --pbx-ip 100.x.y.z --nat-address <the Pi's Tailscale IP> --speed-dial "Name1=101"
+     --pbx-ip 100.x.y.z --nat-address <the Pi's Tailscale IP> --speed-dial "Name1=101" \
+     --speed-dial "Conf Call=800" --speed-dial "Family Menu=100"
    ```
 6. **Phone:** turn DHCP off. Set a static IP (`192.168.1.250`), mask `255.255.255.0`, default router `192.168.1.249`, and TFTP Server 1 to the PBX's Tailscale IP.
 7. **FreePBX extension:** set Rewrite Contact, Force rport and RTP Symmetric to **Yes**.
@@ -29,4 +30,4 @@ Test the whole thing at home before you drive it over. Two Pis with the same `.2
 
 ## Watching the connection
 
-`rtt-remote-log.sh` writes the status and delay of every extension starting with 20 or 30 to `/var/log/asterisk/rtt-remote.log` once a minute. Copy it to `/usr/local/bin/`, `cron/rtt-remote` to `/etc/cron.d/`, and `logrotate/rtt-remote` to `/etc/logrotate.d/`.
+`rtt-remote-log.sh` writes the status and delay of every extension starting with 20 or 30 to `/var/log/asterisk/rtt-remote.log` once a minute. Copy it to `/usr/local/bin/`, `cron/rtt-remote` to `/etc/cron.d/`, and `logrotate/rtt-remote` to `/etc/logrotate.d/`. The log rotates weekly and keeps 8 weeks.
